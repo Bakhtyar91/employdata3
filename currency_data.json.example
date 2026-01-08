@@ -1,0 +1,52 @@
+{
+  "currencies": {
+    "USD": {
+      "name": "US Dollar",
+      "symbol": "$"
+    },
+    "EUR": {
+      "name": "Euro",
+      "symbol": "€"
+    },
+    "GBP": {
+      "name": "British Pound",
+      "symbol": "£"
+    },
+    "JPY": {
+      "name": "Japanese Yen",
+      "symbol": "¥"
+    },
+    "CAD": {
+      "name": "Canadian Dollar",
+      "symbol": "$"
+    }
+  },
+  "rates": {
+    "USD_USD": 1.0,
+    "USD_EUR": 0.92,
+    "USD_GBP": 0.79,
+    "USD_JPY": 149.5,
+    "USD_CAD": 1.33,
+    "EUR_USD": 1.09,
+    "EUR_EUR": 1.0,
+    "EUR_GBP": 0.86,
+    "EUR_JPY": 162.5,
+    "EUR_CAD": 1.45,
+    "GBP_USD": 1.27,
+    "GBP_EUR": 1.16,
+    "GBP_GBP": 1.0,
+    "GBP_JPY": 189.37,
+    "GBP_CAD": 1.69,
+    "JPY_USD": 0.0067,
+    "JPY_EUR": 0.0062,
+    "JPY_GBP": 0.0053,
+    "JPY_JPY": 1.0,
+    "JPY_CAD": 0.0089,
+    "CAD_USD": 0.75,
+    "CAD_EUR": 0.69,
+    "CAD_GBP": 0.59,
+    "CAD_JPY": 112.41,
+    "CAD_CAD": 1.0
+  },
+  "history": []
+}
